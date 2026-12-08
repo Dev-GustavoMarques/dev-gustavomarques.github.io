@@ -13,7 +13,8 @@ repositório ("no perfil" ou "no site").
 | Arquivo | Papel |
 |---|---|
 | `index.html` | Site, tema escuro fixo (`#121212`, texto branco), cartões e lista em tópicos |
-| `portfolio.pdf` | Currículo para enviar, uma página |
+| `portfolio.pdf` | Currículo para enviar, uma página (o site tem um botão que o baixa) |
+| `curriculo.md` | Currículo em texto Markdown, mesmo conteúdo do site |
 | `README.md` | Descrição curta do repositório (não é currículo) |
 
 Não há automação (CI/CD), scripts nem outros arquivos. Não criar nenhum sem pedido.
@@ -28,11 +29,11 @@ Tudo aqui é público: nunca incluir RA, senhas, tokens, documentos ou arquivos 
 - Mensagens de commit no imperativo e em português: `Atualiza a experiência no portfólio`.
 - Um pull request por assunto, com descrição do que mudou.
 
-## Regra principal: uma informação muda, HTML e PDF mudam
+## Regra principal: uma informação muda, HTML, PDF e Markdown mudam
 
 Ao alterar qualquer dado (cargo, datas, certificação, habilidade, contato, objetivo), atualizar
-o `index.html` e o `portfolio.pdf` com a mesma informação. Nada confere os dois automaticamente,
-então reler os dois antes de entregar. Se o dado também aparece no README do perfil (contato,
+o `index.html`, o `portfolio.pdf` e o `curriculo.md` com a mesma informação. Nada confere os
+arquivos automaticamente, então reler os três antes de entregar. Se o dado também aparece no README do perfil (contato,
 cargo, links), avisar o Gustavo para pedir a atualização lá.
 
 ## Decisões do Gustavo (não desfazer sem pedido)
