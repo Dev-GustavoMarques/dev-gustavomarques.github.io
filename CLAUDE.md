@@ -17,8 +17,6 @@ repositório ("no perfil" ou "no site").
 | `curriculo.md` | Currículo em texto Markdown, mesmo conteúdo do site |
 | `README.md` | Descrição curta do repositório (não é currículo) |
 
-Não há automação (CI/CD), scripts nem outros arquivos. Não criar nenhum sem pedido.
-
 Tudo aqui é público: nunca incluir RA, senhas, tokens, documentos ou arquivos privados.
 
 ## Como trabalhamos
